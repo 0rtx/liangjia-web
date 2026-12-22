@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#123c30">
+  <meta name="release" content="site-4b9b4ee7d5b03186.bin">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'self' https://web.ifzq.gtimg.cn https://qt.gtimg.cn https://vip.stock.finance.sina.com.cn https://push2ex.eastmoney.com; script-src 'self' blob:">
+  <link rel="icon" href="data:,">
+  <title>量价策略台 · 云端登录</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;color:#16392e;background:#f2f5f0;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+    main{width:min(100% - 32px,412px);margin:clamp(34px,13vh,150px) auto 28px}
+    header{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:700;margin:0 6px 24px}
+    svg{display:block;border-radius:13px}
+    header small{font-size:12px;background:#dfece4;border-radius:7px;padding:2px 9px;color:#28604a}
+    form{padding:clamp(20px,5vw,30px);background:white;border:1px solid #dce6df;border-radius:22px;box-shadow:0 10px 35px #193c2e0a}
+    h1{font-size:24px;line-height:1.45;margin:0 0 6px}
+    p{margin:0 0 24px;color:#526d60;font-size:14px}
+    label{display:block;font-weight:600}
+    input,button{display:block;width:100%;height:52px;margin:8px 0 18px;border:1px solid #b5cabe;border-radius:11px;font:inherit}
+    input{padding:0 13px;font-size:19px;letter-spacing:2px;background:#fbfcfa;outline-color:#176148}
+    input::placeholder{font-size:15px;letter-spacing:0}
+    button{background:#126346;color:white;border:0;font-weight:650;margin:0;cursor:pointer;font-size:16px}
+    button:disabled{opacity:.6}
+    [role=status]:empty{display:none}
+    [role=status]{margin:14px 0 0;color:#984d16}
+    footer{font-size:13px;text-align:center;color:#577264;margin:18px 8px}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" fill="#123c30"/><path d="m8 30 10-14 7 9 11-15" fill="none" stroke="#c5f79f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 35h24" stroke="#77ab90" stroke-width="2"/></svg>
+      量价策略台 <small>云端版</small>
+    </header>
+    <form method="post">
+      <h1>登录个人工作区</h1>
+      <p>查看盘中盯板、近 30 日涨停和形态复盘。<br>输入访问码，在此设备上打开工作区。</p>
+      <label for="code">云端访问码</label>
+      <input type="password" id="code" name="code" inputmode="numeric" autocomplete="current-password" placeholder="输入 16 位数字" maxlength="19" spellcheck="false" required>
+      <button>进入盘中盯板</button>
+      <p role="status" aria-live="polite"></p>
+    </form>
+    <footer>策略与观察池保存在当前浏览器。请勿转发访问码。</footer>
+  </main>
+  <script src="./open-b13542ec2b330a32.js"></script>
+</body>
+</html>
